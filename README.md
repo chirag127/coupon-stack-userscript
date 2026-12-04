@@ -1,3 +1,5 @@
+> Maintained in [chirag127/coupon-stack-userscript](https://github.com/chirag127/coupon-stack-userscript). [Install](https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # 🎯 Coupon & Referral Stack
 
 Finds the **promo / coupon / referral box** on any retailer page, tries a small,
@@ -16,7 +18,7 @@ no server, no build.
 First read the shared **[userscript install guide](https://github.com/chirag127/userscript-install-guide)**
 (how to set up ScriptCat / Tampermonkey). Then click:
 
-**[Install coupon-stack-userscript.user.js](https://github.com/chirag127/coupon-stack-userscript/raw/main/coupon-stack-userscript.user.js)**
+**[Install coupon-stack.user.js](https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js)**
 
 ## Use
 
@@ -67,17 +69,3 @@ Part of the [userscript collection](https://github.com/chirag127/userscript-inst
 ## License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/coupon-stack-userscript.md`](../../../../../docs/okf/scripts/coupon-stack-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.
