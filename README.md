@@ -66,6 +66,33 @@ check, or modify the order total directly. Verify the final total before paying.
 
 Part of the [userscript collection](https://github.com/chirag127/userscript-install-guide).
 
+## Configuration
+
+- Code pool: stored in `localStorage` under `cps_user_pool_v1` (per origin). Add codes in the panel.
+- Built-in seed: `BUILTIN_POOL` in the script (only `example.com` demo codes).
+- Constants in the script: `MAX_SWEEP = 8` attempts per run, `SETTLE_MS = 900` ms wait for feedback.
+- Hotkey: `Alt+H` toggles the panel. It is ignored while focus is in an input.
+
+## Test
+
+There is no test suite. Check syntax with:
+
+```sh
+node --check coupon-stack.user.js
+```
+
+For behavior, install the script, open a page with a promo box, press `Alt+H`, run **1 · Dry run**, then **2 · Apply best**.
+
+## Project layout
+
+| Path | Purpose |
+|------|---------|
+| `coupon-stack.user.js` | The userscript. This is the product. |
+| `coupon-stack-userscript.user.js` | Byte-identical copy of the script. [GUESS] kept for an alternate install name. |
+| `AGENTS.md` | Agent rules for this repo. |
+| `okf/` | Knowledge bundle (architecture, commands, decisions). |
+| `LICENSE` | MIT license. |
+
 ## License
 
 [MIT](LICENSE) © 2026 chirag127
