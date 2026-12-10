@@ -15,15 +15,7 @@ No package.json, build or test suite exists.
 node --check coupon-stack.user.js
 ```
 
-Healthy output: nothing, exit code 0. Verified 2026-12-07.
-
-## Copy check
-
-```sh
-cmp coupon-stack.user.js coupon-stack-userscript.user.js && echo SAME
-```
-
-Healthy output: `SAME`. Verified 2026-12-07.
+Healthy output: nothing, exit code 0. Verified 2026-12-10.
 
 ## Manual browser test
 

@@ -1,4 +1,4 @@
-> Maintained in [chirag127/coupon-stack-userscript](https://github.com/chirag127/coupon-stack-userscript). [Install](https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+> Maintained in [chirag127/coupon-stack-userscript](https://github.com/chirag127/coupon-stack-userscript). [Install](https://raw.githubusercontent.com/chirag127/coupon-stack-userscript/main/coupon-stack.user.js) · [Catalog](https://userscripts.oriz.in/)
 
 # 🎯 Coupon & Referral Stack
 
@@ -88,7 +88,6 @@ For behavior, install the script, open a page with a promo box, press `Alt+H`, r
 | Path | Purpose |
 |------|---------|
 | `coupon-stack.user.js` | The userscript. This is the product. |
-| `coupon-stack-userscript.user.js` | Byte-identical copy of the script. [GUESS] kept for an alternate install name. |
 | `AGENTS.md` | Agent rules for this repo. |
 | `okf/` | Knowledge bundle (architecture, commands, decisions). |
 | `LICENSE` | MIT license. |
